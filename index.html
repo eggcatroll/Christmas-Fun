@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Santa’s Village 3D • North Pole</title>
+<link rel="stylesheet" href="style.css?v=bakery1">
+<body class="dressing"><main>
+<div id="scene"><canvas id="world" aria-label="3D Christmas village"></canvas><canvas id="dance" width="164" height="164" role="img" aria-label="Dancing Pepe"></canvas><div id="spot" hidden></div><canvas aria-hidden="true" id="flakes"></canvas></div>
+<header><div class="brand"><canvas id="logo" width="32" height="32"></canvas> North Pole</div><div><button id="cam" aria-pressed="false" aria-label="Change camera angle" title="Raise camera"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg></button><button id="editElf" aria-label="Change elf" title="Change elf">Elf</button><button id="songs" title="Music Box" aria-label="Music Box">♫</button><button id="help" aria-label="How to play">?</button></div></header>
+<section><h1>Santa’s Village</h1><div id="count"></div></section>
+<nav aria-label="Explore the village">
+<button data-page="deer">Reindeer Studio</button>
+<button data-page="flight">Santa Tracker</button>
+<button data-page="boss">Meet Jesus</button>
+<button data-page="pet">Pet Krampus</button>
+<button data-page="games">★ Play games</button></nav>
+<div id="tailor">
+ <div id="preview"><button id="mix">Surprise me</button></div>
+ <div id="choices"><div id="elfTabs" role="group" aria-label="Design your elf"><button aria-pressed="true" id="lookTab">My elf</button><button id="gearTab" aria-pressed="false">Accessories</button></div><div id="palette"></div>
+ <button id="enter">Enter village</button></div>
+</div>
+<button id="explore">Leave North Pole</button>
+<div id="orbitHud"><p>Tap the planet or hold to walk</p><button id="returnHome">Back to North Pole</button></div>
+<div id="tip">Tap the snow to walk</div>
+<aside id="indoors" hidden><div id="roomName"></div><div id="roomButtons"><button id="activity"></button><button id="leave">Go outside</button></div></aside>
+<div id="iris" aria-hidden="true"></div></main>
+<dialog aria-labelledby="heading"><button id="close" aria-label="Back to village">×</button><h2 id="heading"></h2><article></article></dialog>
+<script src="pepe.js"></script><script src="pixel.js?v=bakery1"></script><script src="extras.js?v=games"></script><script src="cookies.js"></script><script src="arcade.js?v=bakery1"></script><script src="app.js?v=bakery1"></script><script src="carols.js?v=bakery1"></script><script src="world.js?v=bakery1"></script><script src="elf.js?v=extras2"></script></body></html>
